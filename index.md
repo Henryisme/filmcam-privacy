@@ -55,7 +55,7 @@ AI 選片、AI 拍照助手、AI 風格顧問都在你的 iPhone 上執行（使
 
 ## 聯絡我們
 
-對隱私權有任何問題，請寄信到：**[你的 Email]**
+對隱私權有任何問題，請寄信到：happservice@gmail.com
 
 ---
 
@@ -112,4 +112,4 @@ If this policy changes, the update will be posted on this page and the "Last upd
 
 ## Contact
 
-For any privacy questions, email: **[your email]**
+For any privacy questions, email: happservice@gmail.com
