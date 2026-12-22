@@ -1,12 +1,12 @@
 ---
-title: 風格底片相機 隱私權政策 / Privacy Policy
+title: Fika Cam 隱私權政策 / Privacy Policy
 ---
 
-# 風格底片相機 隱私權政策
+# Fika Cam 隱私權政策
 
 最後更新：2026 年 12 月
 
-「風格底片相機」（以下稱「本 App」）重視你的隱私。這份政策說明本 App 會用到哪些資料、怎麼使用，以及不會做的事。
+「Fika Cam」（以下稱「本 App」）重視你的隱私。這份政策說明本 App 會用到哪些資料、怎麼使用，以及不會做的事。
 
 ## 我們不會做的事
 
@@ -55,15 +55,15 @@ AI 選片、AI 拍照助手、AI 風格顧問都在你的 iPhone 上執行（使
 
 ## 聯絡我們
 
-對隱私權有任何問題，請寄信到：happservice995@gmail.com
+對隱私權有任何問題，請寄信到：**[你的 Email]**
 
 ---
 
-# FilmCam Privacy Policy
+# Fika Cam Privacy Policy
 
 Last updated: December 2026
 
-FilmCam ("the app") respects your privacy. This policy explains what data the app uses, how it is used, and what it never does.
+Fika Cam ("the app") respects your privacy. This policy explains what data the app uses, how it is used, and what it never does.
 
 ## What we never do
 
@@ -112,4 +112,4 @@ If this policy changes, the update will be posted on this page and the "Last upd
 
 ## Contact
 
-For any privacy questions, email: happservice995@gmail.com
+For any privacy questions, email: **[your email]**
