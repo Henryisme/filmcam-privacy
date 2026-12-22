@@ -4,7 +4,7 @@ title: 風格底片相機 支援 / Support
 
 # 風格底片相機 支援
 
-有問題、建議或發現錯誤，歡迎寄信到：happservice@gmail.com
+有問題、建議或發現錯誤，歡迎寄信到：happservice995@gmail.com
 
 來信時附上你的 iPhone 型號和 iOS 版本，我們可以更快幫你找到問題。
 
@@ -28,7 +28,7 @@ App →「設定」→「輸入兌換代碼」。
 
 # FilmCam Support
 
-Questions, ideas or found a bug? Email us at happservice@gmail.com.
+Questions, ideas or found a bug? Email us at happservice995@gmail.com.
 
 Including your iPhone model and iOS version helps us find the problem faster.
 
